@@ -32,8 +32,8 @@ jobs:
 
       - name: Build Image
         run: |
-          docker build -t Atividade_Docker/aula-devops:1.0 .
+          docker build -t atividade_docker/aula-devops:1.0 .
 
       - name: Push Image
         run: |
-          docker push Atividade_Docker/aula-devops:1.0
+          docker push atividade_docker/aula-devops:1.0
